@@ -1,0 +1,218 @@
+@inproceedings{10.1145/3770855.3818662,
+author = {Wu, Liang and Wan, Kelly and Darbari, Mayank and Hong, Liangjie},
+title = {Towards Resilient and Autonomous Networks: A BlueSky Vision on AI-Native 6G},
+year = {2026},
+isbn = {9798400722592},
+publisher = {Association for Computing Machinery},
+address = {New York, NY, USA},
+url = {https://doi.org/10.1145/3770855.3818662},
+doi = {10.1145/3770855.3818662},
+abstract = {The proliferation of emerging applications, such as autonomous driving and immersive experiences, demands cellular networks that are not only faster, but fundamentally more resilient and autonomous. This paper presents a BlueSky vision on how Artificial Intelligence will be natively integrated into 6G, shifting the paradigm from Network for AI to AI for Network. We envision that, unlike 5G's reliance on scattered, ad-hoc models each trained for a single task, native AI in the 6G era will be anchored by a foundation model and orchestrated via collaborative multi-agent systems, framing network management as a unified, multi-modal, multi-task optimization problem. Built on this vision, we outline two transformative directions. The first focuses on developing a 6G foundation model as a unified backbone, with task-specific knowledge distilled into compact models suited for diverse edge deployments. The second advances multi-agent systems designed to autonomously diagnose, maintain, and recover networks with minimal human intervention. These directions chart a roadmap for 6G to evolve into an intelligent, self-sustaining communication infrastructure.},
+booktitle = {Proceedings of the 32nd ACM SIGKDD Conference on Knowledge Discovery and Data Mining V.2},
+pages = {13239–13244},
+numpages = {6},
+keywords = {6g, foundation model, multi-agent systems, ai-native networks, telecommunications},
+location = {Jeju Island, Republic of Korea},
+series = {KDD '26}
+}
+
+@inproceedings{10.1145/3842721.3849657,
+author = {Ma, Yibo and Wang, Tianxin and Chai, Haoye and Li, Yong and Marina, Mahesh},
+title = {TWINERGY: Digital Twin Empowered Practical Energy Saving in Heterogeneous Mobile Networks},
+year = {2026},
+isbn = {9798400729751},
+publisher = {Association for Computing Machinery},
+address = {New York, NY, USA},
+url = {https://doi.org/10.1145/3842721.3849657},
+doi = {10.1145/3842721.3849657},
+abstract = {Energy consumption has become a pressing concern as mobile networks expand rapidly, with the radio access network accounting for the dominant share. Among energy-saving techniques, cell shutdown offers large saving potential: it selectively switches off capacity cells in heterogeneous networks while a coverage layer preserves service. However, optimizing cell shutdown policies faces two key challenges: (i) live trial-and-error is prohibitively risky, while traditional simulators cannot capture the complex dynamics needed for reliable evaluation; (ii) operator-deployed threshold policies are interpretable but hard to optimize at scale. On the other hand, binary status optimization is more tractable but produces policies incompatible with operator workflows. We propose Twinergy, a digital twin-empowered framework for practical cell shutdown at scale. Twinergy builds a Network Digital Twin for safe virtual evaluation, and decouples policy design into two stages: first optimizing binary on/off decisions under QoS constraints, and then mapping them into deployable thresholds, with a dedicated module for each. For scalable decision optimization, we design Cable, a multi-agent reinforcement learning framework with shared policies, causal graph-based spatio-temporal encoding, and credit-guided cooperative learning. For threshold synthesis, we design a differentiable mapping module that introduces SoftControl as a surrogate for hard dual-threshold logic, enabling thresholds to be calibrated in continuous space via stable supervised optimization. Experiments on a digital twin built from 14,349 real-world base stations and deployments across three commercial trial networks with over 3,400 cells show that Twinergy achieves up to 26.0\% and 12.4\% energy savings in 4G and 5G digital-twin evaluation, respectively, and delivers up to 13.07\% and 12.20\% energy-efficiency improvements in rural and dense 5G live networks without degrading QoS.},
+booktitle = {Proceedings of the Twenty-Seventh International Symposium on Theory, Algorithmic Foundations, and Protocol Design for Mobile Networks and Mobile Computing},
+pages = {371–380},
+numpages = {10},
+keywords = {Mobile networks, network digital twins, cell shutdown},
+location = {Tokyo, Japan},
+series = {MobiHoc '26}
+}
+
+@inproceedings{10.1145/3795866.3844774,
+author = {Ma, Yibo and Wang, Tianxin and Chai, Haoye and Li, Yong and Marina, Mahesh},
+title = {WiP: TWINERGY - Towards Deployable Cell Shutdown with Network Digital Twins},
+year = {2026},
+isbn = {9798400725050},
+publisher = {Association for Computing Machinery},
+address = {New York, NY, USA},
+url = {https://doi.org/10.1145/3795866.3844774},
+doi = {10.1145/3795866.3844774},
+abstract = {Cell shutdown is a critical mechanism for reducing mobile network energy consumption, but optimizing it remains difficult in practice. Live trial-and-error can overload cells and degrade service; currently deployed threshold-based policies are interpretable but hard to optimize at scale. This paper presents Twinergy, which searches for safe binary shutdown decisions in a high-fidelity network digital twin and maps them into thresholds for currently deployed threshold-based policies. Twinergy combines a data- and knowledge-driven digital twin, scalable multi-agent reinforcement learning (RL), and differentiable threshold mapping. Twinergy saves 26.0\%/12.4\% energy on real-world 4G/5G network data with 14,349 base stations. Live trials show up to 13.07\%/12.20\% energy-efficiency gains with no user-experience degradation.},
+booktitle = {Proceedings of the 32nd Annual International Conference on Mobile Computing and Networking},
+pages = {1654–1657},
+numpages = {4},
+keywords = {Mobile networks, network digital twins, energy efficiency, cell shutdown},
+location = {Austin, TX, USA},
+series = {MobiCom '26}
+}
+
+@inproceedings{10.1145/3795866.3848432,
+author = {Bai, Zhicheng and Ban, Rui and You, Zhiyuan and Sun, Yutong and Wang, Jialin and Guo, Haoyuan and Chen, Xinmiao and Zhong, Zhigang},
+title = {Demo: A Propagation-Theory and Knowledge-Enhanced Intent-Driven Platform for 6G Network Twinning},
+year = {2026},
+isbn = {9798400725050},
+publisher = {Association for Computing Machinery},
+address = {New York, NY, USA},
+url = {https://doi.org/10.1145/3795866.3848432},
+doi = {10.1145/3795866.3848432},
+abstract = {For sixth-generation (6G) communication systems, network digital twins have become a cornerstone for planning, design, and optimization across terrestrial, low-altitude, and non-terrestrial domains. To enable rapid large-area network planning and twinning from multisource heterogeneous data, this demo proposes a propagation-theory and knowledge-enhanced intent-driven platform (PKIP), in which a wireless propagation knowledge-enhanced radio foundation model and large language model-driven intent understanding are jointly incorporated. The proposed PKIP reconstructs the radio propagation environment and visualizes natural-language intent as dynamically evolving trends of communication key performance indicators in response to variations of the real network. Two demos are showcased: intent-driven regional coverage twinning and intent-driven low-altitude route twinning. PKIP supports 6G network planning, design validation, and optimization-parameter acquisition, achieving errors below 5 dB and a 91.3\% latency reduction.},
+booktitle = {Proceedings of the 32nd Annual International Conference on Mobile Computing and Networking},
+pages = {1870–1872},
+numpages = {3},
+keywords = {6G wireless networks, network digital twin, intent-driven networking, wireless propagation knowledge, radio foundation model, network planning and optimization},
+location = {Austin, TX, USA},
+series = {MobiCom '26}
+}
+
+@inproceedings{10.1145/3774906.3802777,
+author = {Chamorro Martinez, Roberto and Cameron Matson, N. and Sundaresan, Karthikeyan},
+title = {SERENADE: A Digital Twin Emulator for LEO Satellite Networking At-Scale},
+year = {2026},
+isbn = {9798400723094},
+publisher = {Association for Computing Machinery},
+address = {New York, NY, USA},
+url = {https://doi.org/10.1145/3774906.3802777},
+doi = {10.1145/3774906.3802777},
+abstract = {In this work we propose SERENADE: a large-scale, real-time, and flexible emulator for satellite networking. While existing tools rely on heavier container-based node emulation, SERENADE is written in Go, and models nodes using ultra-lightweight threads. This design enables SERENADE to realistically emulate up to several 100,000s of nodes (both satellite and ground nodes) on a single machine, a first of its kind. We ensure that scale does not come at the expense of responsiveness; SERENADE starts up in a few seconds and tracks satellite trajectories in real time (rather than being pre-computed), making it ultra-responsive to changes on-the-fly. Additionally, SERENADE is designed to interface easily with external applications, allowing for arbitrary and dynamic network inputs and measurements. These features make it the first satellite network emulator suitable to operate as a digital twin for satellite networking. Our evaluations highlight SERENADE’s ability to efficiently scale while maintaining a high degree of networking realism and remaining adaptable. We demonstrate SERENADE’s digital twin capabilities through several real-world case studies, including disaster relief and satellite constellation updates. We also use SERENADE to illustrate how many proposed frameworks for user-satellite association fail to effectively scale to large deployment scenarios and result in grossly under-utilized network resources.},
+booktitle = {Proceedings of the 2026 ACM/IEEE International Conference on Embedded Artificial Intelligence and Sensing Systems},
+pages = {704–717},
+numpages = {14},
+keywords = {LEO Satellite Networks, Network Emulation, Digital Twin, Starlink, Go, Scalability},
+location = {Saint Malo, France},
+series = {SenSys '26}
+}
+
+@inproceedings{10.1145/3842434.3844961,
+author = {Knight, Samuel and Mart{\'i}nez-Durive, Orlando E. and Mart{\'i}nez-Gonz{\'a}lez, Ana and Diallo, Alec F. and Duque, Alexis and Patras, Paul and Fiore, Marco},
+title = {Test Before You Sleep: A Policy-Reactive Digital Twin for RAN Carrier Switch-Off},
+year = {2026},
+isbn = {9798400729577},
+publisher = {Association for Computing Machinery},
+address = {New York, NY, USA},
+url = {https://doi.org/10.1145/3842434.3844961},
+doi = {10.1145/3842434.3844961},
+abstract = {Energy consumption is a dominant operational cost and a chief sustainability concern for Mobile Network Operators (MNOs), and the Radio Access Networks (RANs) alone account for around 73\% of total network energy expenditures. Switching off capacity Radio Frequency (RF) carriers at times of low service demand is the most immediate means to reduce the energy footprint of RAN infrastructure. However, every switch-off decision also removes wireless capacity and risks degrading Quality of Service (QoS). The possibility of upsetting customers precludes operators from trialing aggressive carrier control policies on live networks, making it arduous to adopt innovative RAN energy efficiency policies, such as those based on Machine Learning (ML). In this paper, we present a policy-reactive RAN Digital Twin (DT) that reproduces at scale realistic traffic demands, post-switch-of handovers, energy costs, and QoS performance. The DT lets an external policy submit switch-on/off actions, redistributes load across the RAN according to such actions, and outputs energy consumption and potential QoS degradation over an open interface. We validate each component of the proposed DT against operator measurements and the literature, instantiate the twin on a real city-scale deployment with 3,054 carriers, and expose the energy-QoS trade-offs that characterize baseline threshold policies.},
+booktitle = {Proceedings of the ACM Workshop on Digital Twins over NextG Wireless Networks},
+pages = {17–23},
+numpages = {7},
+keywords = {digital twin, generative adversarial networks, GAN, synthetic data generation, mobile networks, network simulation},
+location = {Austin, TX, USA},
+series = {DTwin '26}
+}
+
+@inproceedings{10.1145/3842434.3844964,
+author = {Knight, Samuel and Mart{\'i}nez-Durive, Orlando E. and Mart{\'i}nez-Gonz{\'a}lez, Ana and Diallo, Alec F. and Duque, Alexis and Patras, Paul and Fiore, Marco},
+title = {Demo: A Policy-Reactive Digital Twin for RAN Carrier Switch-Off},
+year = {2026},
+isbn = {9798400729577},
+publisher = {Association for Computing Machinery},
+address = {New York, NY, USA},
+url = {https://doi.org/10.1145/3842434.3844964},
+doi = {10.1145/3842434.3844964},
+abstract = {Reducing energy consumption is a primary goal for the mobile industry, with strong environmental and economic implications. Energy already accounts for a significant portion of a mobile operator's operational expenditure, with the Radio Access Network (RAN) alone responsible for 73\% of the total energy an operator consumes [1]. Digital Twins (DTs) are appealing in this setting because they let operators anticipate load, test new configurations, and estimate their impact before changing the production network. In this work we focus on the configuration decision that matters most for RAN energy, i.e., which carriers to switch on or off, and when.},
+booktitle = {Proceedings of the ACM Workshop on Digital Twins over NextG Wireless Networks},
+pages = {26–27},
+numpages = {2},
+keywords = {digital twin, synthetic data generation, mobile networks},
+location = {Austin, TX, USA},
+series = {DTwin '26}
+}
+
+@inproceedings{10.1145/3801228.3801292,
+author = {Li, Deyi and Zheng, Yuting and Xu, Lexi and Jin, Yuchao and Li, Yi and Wang, Jingyun and Guo, Shengli and Lyu, Feibi and Li, Rong},
+title = {Research on AI-Assisted Wireless Network Capacity Planning},
+year = {2026},
+isbn = {9798400721755},
+publisher = {Association for Computing Machinery},
+address = {New York, NY, USA},
+url = {https://doi.org/10.1145/3801228.3801292},
+doi = {10.1145/3801228.3801292},
+abstract = {With the large-scale deployment of 5G networks largely completed, the focus of wireless network planning has gradually shifted from coverage gap filling to capacity expansion. Scientific capacity planning is crucial for meeting future service requirements, enhancing user experience and spectral efficiency, and optimizing investment effect. This paper explores the core workflow of 5G wireless network capacity planning and investigates the supportive role of artificial intelligence (AI) in key stages such as demand forecasting, current network assessment, and cell expansion decision-making. By integrating multi-dimensional data from operators’ B-domain (business domain) and O-domain (operations domain), intelligent prediction models based on time series analysis and machine learning are constructed to dynamically and granularly identify network-wide traffic trends and cell-level capacity bottlenecks. AI methods can effectively differentiate capacity pressures across diverse service scenarios and accurately determine the necessity of expansion, thereby enabling differentiated, data-driven planning decisions that significantly improve planning foresight and resource utilization efficiency.},
+booktitle = {Proceedings of the 2026 5th International Conference on Big Data, Information and Computer Network},
+pages = {414–419},
+numpages = {6},
+keywords = {Artificial Intelligence, Capacity Planning, Cell Capacity Scaling, Traffic Forecasting, Wireless Network},
+location = {Kuala Lumpur, Malaysia},
+series = {BDICN '26}
+}
+
+@proceedings{10.1145/3784833,
+title = {ICCIP '25: Proceedings of the 2025 11th International Conference on Communication and Information Processing},
+year = {2025},
+isbn = {9798400721922},
+publisher = {Association for Computing Machinery},
+address = {New York, NY, USA},
+location = {Lingshui, Hainan, China}
+}
+
+@proceedings{10.1145/3842721,
+title = {MobiHoc '26: Proceedings of the Twenty-seventh International Symposium on Theory, Algorithmic Foundations, and Protocol Design for Mobile Networks and Mobile Computing},
+year = {2026},
+isbn = {9798400729751},
+publisher = {Association for Computing Machinery},
+address = {New York, NY, USA},
+location = {Tokyo, Japan}
+}
+
+@proceedings{10.1145/3795866,
+title = {MobiCom '26: Proceedings of the 32nd Annual International Conference on Mobile Computing and Networking},
+year = {2026},
+isbn = {9798400725050},
+publisher = {Association for Computing Machinery},
+address = {New York, NY, USA},
+location = {Austin, TX, USA}
+}
+
+@proceedings{10.1145/3774906,
+editor = {Gian Pietro Picco, Thiemo Voigt, Jeremy Gummeson, Pei Zhang and Marco Z{\'u}{\~n}iga},
+title = {SenSys '26: Proceedings of the 2026 ACM/IEEE International Conference on Embedded Artificial Intelligence and Sensing Systems},
+year = {2026},
+isbn = {9798400723094},
+publisher = {Association for Computing Machinery},
+address = {New York, NY, USA},
+abstract = {Welcome to the inaugural edition of the International Conference on Embedded Artificial Intelligence and Sensing Systems, SenSys 2026!},
+location = {Saint Malo, France}
+}
+
+@proceedings{10.1145/3801359,
+title = {BDCTA '26: Proceedings of the 2026 2nd International Conference on Big Data, Communication Technology and Computer Applications},
+year = {2026},
+isbn = {9798400722158},
+publisher = {Association for Computing Machinery},
+address = {New York, NY, USA},
+location = {Harbin, China}
+}
+
+@proceedings{10.1145/3801228,
+title = {BDICN '26: Proceedings of the 2026 5th International Conference on Big Data, Information and Computer Network},
+year = {2026},
+isbn = {9798400721755},
+publisher = {Association for Computing Machinery},
+address = {New York, NY, USA},
+location = {Kuala Lumpur, Malaysia}
+}
+
+@proceedings{10.1145/3849493,
+title = {AIFM '26: Proceedings of the 2026 2nd International Conference on Artificial Intelligence and Foundation Model},
+year = {2026},
+isbn = {9798400724589},
+publisher = {Association for Computing Machinery},
+address = {New York, NY, USA},
+location = {Xinjiang, China}
+}
+
+@proceedings{10.1145/3872188,
+title = {NSysS '26: Proceedings of the 13th International Conference on Next Generation Computing, Communication, Systems and Security},
+year = {2026},
+isbn = {9798400729607},
+publisher = {Association for Computing Machinery},
+address = {New York, NY, USA},
+location = {Cox's Bazar, Bangladesh}
+}
+
